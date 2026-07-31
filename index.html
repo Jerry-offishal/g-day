@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Girlfriend Day 💌</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <canvas id="confetti-canvas"></canvas>
+
+  <div class="scene">
+
+    <!-- ETAPE 1 : Enveloppe -->
+    <div class="enveloppe-container" id="enveloppeContainer">
+      <div class="enveloppe" id="enveloppe">
+        <div class="rabat"></div>
+        <div class="corps">
+          <div class="coeur">❤</div>
+        </div>
+      </div>
+      <p class="indice">Appuie sur l'enveloppe</p>
+    </div>
+
+    <!-- ETAPE 2 : Lettre -->
+    <div class="lettre-container" id="lettreContainer">
+      <div class="lettre">
+        <p class="titre-lettre">Bonne Girlfriend Day 💕</p>
+        <p class="question">Veux-tu être ma girlfriend Hadi ?</p>
+        <div class="boutons">
+          <button class="btn oui" id="btnOui">Oui</button>
+          <button class="btn non" id="btnNon">Non</button>
+        </div>
+      </div>
+    </div>
+
+    <!-- ETAPE 3 : Message final -->
+    <div class="final-container" id="finalContainer">
+      <div class="final-message">
+        <p class="grand-coeur">❤</p>
+        <h1>Elle a dit OUI !</h1>
+        <p class="sous-texte">Je t'aime 💕</p>
+      </div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
